@@ -4,20 +4,14 @@
 
 <h1 align="center">Engineering the Agentified World</h1>
 
-Software has long been built around instructions: a person decides each step, and a system carries it out. What happens when we can give a system an objective instead—and let it navigate the steps with us?
+We’re building **Agentinautix** to turn GitHub into an autonomous software development platform. Our goal is to connect GitHub’s built-in AI agents and workflows so they can turn a product idea into working software.
 
-Agentinautix is exploring that possibility through the engineering of autonomous intelligent agents and the ecosystems they inhabit. We envision digital environments where agents can understand context, use tools, coordinate with one another, and work alongside people to move meaningful work forward.
+People define what the software should do, how to measure success, and which decisions need human approval. Agentinautix is designed to coordinate the work across repositories, from planning the first change to verifying the complete solution.
 
-## Beyond the individual agent
+## How the agents work together
 
-An agent is only as capable as the environment around it. To turn intelligence into useful action, it needs ways to communicate, access tools, share context, and operate within boundaries. When several agents work together, coordination and accountability matter as much as individual capability.
+Imagine asking for a way to download your order history as a spreadsheet. One agent might plan the change, another build the export service, and a third add the download button. A review agent could check that the spreadsheet contains the right orders and that each customer can access only their own data.
 
-We focus on the connective tissue: the infrastructure, orchestration, communication, and governance that bring agents, tools, systems, and people together. From autonomous task execution and Model Context Protocol (MCP) integration to collective intelligence and human oversight, our aim is to make agentic systems practical, secure, and collaborative by design.
+What happens if the button works but the spreadsheet is missing half the orders?
 
-## A new way to navigate work
-
-The name **Agentinautix** combines the idea of an *agent* with *naut*, from the Greek for sailor or navigator. It reflects how we see intelligent agents: not just responding to commands, but navigating digital environments in pursuit of a purpose.
-
-We call the discipline of engineering these systems **Agentinautics**. We call the transformation of existing workflows and environments through autonomous agents **agentification**. These are our proposed terms for a field we want to help shape—not claims of established industry terminology.
-
-Our ambition is broader than any one model, platform, language, or industry. We are building toward a world where people and intelligent systems can accomplish more together.
+That’s where coordination matters. GitHub Issues and Projects keep the original request and the related tasks connected. GitHub Actions runs the tests, and pull requests capture the changes and review feedback. Agentinautix is designed to use that context to route a failure back to the right agent and check the fix against the original request. The team can follow the work in GitHub without having to manage each handoff.
